@@ -1,0 +1,508 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<style>
+:root {
+--primary: 0 194 188;
+--primary-foreground: 255 255 255;
+--secondary: 255 255 255 / 0.05;
+--background: 9 9 11;
+--foreground: 250 250 250;
+--border: 255 255 255 / 0.05;
+--card: var(--background);
+--muted: var(--secondary);
+--muted-foreground: 171 171 171;
+--radius: 0.7rem;
+}
+</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Início">
+<meta property="og:site_name" content="Cristal Store">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://cdn.mginex.com/storage/d293fdcd-b888-4b68-9154-d4fa319be496.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="description" content="">
+<link rel="icon" type="image/x-icon" href="d293fdcd-b888-4b68-9154-d4fa319be496.png">
+<link rel="stylesheet" href="main.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="css2" rel="stylesheet">
+<link rel="stylesheet" href="all.css">
+<!-- GOOGLE_TAG_MANAGER -->
+
+<!-- FACEBOOK_PIXEL -->
+
+<!-- CRISP -->
+
+<title>
+Início - Cristal Store
+</title>
+<script src=""></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+typography: {
+DEFAULT: {
+css: {
+color: "rgb(var(--foreground))",
+"--tw-prose-body": "rgb(var(--foreground))",
+"--tw-prose-headings": "rgb(var(--foreground))",
+"--tw-prose-lead": "rgb(var(--muted-foreground))",
+"--tw-prose-links": "rgb(var(--primary))",
+"--tw-prose-bold": "rgb(var(--foreground))",
+"--tw-prose-counters": "rgb(var(--muted-foreground))",
+"--tw-prose-bullets": "rgb(var(--muted-foreground))",
+"--tw-prose-hr": "rgb(var(--border))",
+"--tw-prose-quotes": "rgb(var(--foreground))",
+"--tw-prose-quote-borders": "rgb(var(--border))",
+"--tw-prose-captions": "rgb(var(--muted-foreground))",
+"--tw-prose-code": "rgb(var(--foreground))",
+"--tw-prose-pre-code": "rgb(var(--muted-foreground))",
+"--tw-prose-pre-bg": "rgb(var(--muted))",
+"--tw-prose-th-borders": "rgb(var(--border))",
+"--tw-prose-td-borders": "rgb(var(--border))",
+},
+},
+},
+colors: {
+primary: "rgb(var(--primary))",
+"primary-foreground": "rgb(var(--primary-foreground))",
+secondary: "rgb(var(--secondary))",
+background: "rgb(var(--background))",
+card: "rgb(var(--card))",
+foreground: "rgb(var(--foreground))",
+border: "rgb(var(--border))",
+muted: "rgb(var(--muted))",
+"muted-foreground": "rgb(var(--muted-foreground))",
+},
+borderRadius: {
+xl: "calc(var(--radius) + 2px)",
+lg: "var(--radius)",
+md: "calc(var(--radius) - 2px)",
+sm: "calc(var(--radius) - 4px)",
+full: "500px",
+},
+},
+container: {
+center: true,
+padding: "1rem",
+screens: {
+"2xl": "1500px",
+},
+},
+},
+};
+</script>
+<style type="text/tailwindcss">
+@layer base {
+* {
+@apply border-border p-0 m-0 box-border border-border;
+}
+body {
+font-family: 'Geist', sans-serif;
+@apply bg-background text-foreground;
+}
+::-webkit-scrollbar {
+width: 5px;
+height: 5px;
+}
+::-webkit-scrollbar-track {
+@apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+@apply bg-primary rounded-md;
+}
+}
+</style>
+</head>
+<body>
+<header class="sticky top-0 backdrop-blur-md z-20 py-6 border-b bg-background/80">
+<div class="container">
+<nav class="flex items-center justify-between">
+<a href="" class="flex items-center gap-2">
+<img src="d293fdcd-b888-4b68-9154-d4fa319be496.png" class="w-11 h-11 rounded-md object-cover" alt="">
+<div class="hidden sm:flex items-center gap-1 font-semibold tracking-tighter overflow-hidden">
+<span class="line-clamp-1">Cristal Store</span>
+<div class="flex items-center justify-center relative">
+<i data-lucide="badge" class="fill-blue-500 text-blue-500 size-5"></i>
+<i data-lucide="check" class="absolute size-3.5 text-white"></i>
+</div>
+</div>
+</a>
+<div class="absolute top-20 left-0 p-4 bg-background border-b sm:bg-transparent sm:border-0 sm:p-0 sm:top-0 sm:left-0 w-full sm:w-fit sm:px-0 sm:relative hidden lg:block" id="search-popover">
+<div class="relative flex items-center w-full sm:w-[430px]">
+<input placeholder="Procure pelo nome do produto" class="flex w-full border-2 border-input bg-transparent px-3 py-1 text-sm shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:border-primary disabled:cursor-not-allowed disabled:opacity-50 pl-12 h-11 rounded-full" id="search">
+<i data-lucide="search" class="absolute left-4 size-5 text-muted-foreground"></i>
+<div class="absolute bg-background rounded-md border backdrop-blur-sm shadow w-full top-16 border overflow-hidden z-50 max-h-96 overflow-y-auto hidden" id="search-items"></div>
+</div>
+</div>
+<ul class="flex items-center gap-2 md:gap-5">
+<li class="block sm:hidden">
+<button id="toggle-search" type="button" class="gap-2 relative inline-flex items-center gap-2 justify-center whitespace-nowrap rounded-md font-semibold transition-[background-color,color,transform,border-color] duration-150 ease-out-quad focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-white/10 hover:border-transparent hover:bg-white/10 hover:text-secondary-foreground h-10 px-3 text-[0.9rem] active:scale-[0.975] relative">
+<i data-lucide="search" class="size-5"></i>
+</button>
+</li>
+<li>
+<button id="cart-button" onclick="openCart()" type="button" class="gap-2 relative inline-flex items-center gap-2 justify-center whitespace-nowrap rounded-md font-semibold transition-[background-color,color,transform,border-color] duration-150 ease-out-quad focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-white/10 hover:border-transparent hover:bg-white/10 hover:text-secondary-foreground h-10 px-3 text-[0.9rem] active:scale-[0.975] relative">
+<i data-lucide="shopping-cart" class="size-5"></i>
+<span class="hidden sm:block">Carrinho</span>
+</button>
+</li>
+<li>
+
+<a href="login" class="relative inline-flex items-center gap-2 justify-center whitespace-nowrap rounded-md font-semibold transition-[background-color,color,transform,border-color] duration-150 ease-out-quad focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-transparent bg-primary text-primary-foreground hover:border-transparent hover:bg-primary/70 h-10 px-3 text-[0.9rem] active:scale-[0.975] relative">
+<i data-lucide="log-in" class="mr-2 size-5"></i>
+Entrar
+</a>
+
+</li>
+</ul>
+</nav>
+</div>
+</header>
+<div class="fixed inset-0 z-[-10] overflow-hidden">
+<div class="size-[30rem] rounded-full bg-gradient-to-bl from-primary/15 blur-3xl absolute -top-1/3"></div>
+<div class="hidden sm:block size-[45rem] rounded-full bg-gradient-to-bl from-primary/30 blur-3xl absolute -top-1/3 -right-1/2 sm:right-20"></div>
+<div class="opacity-15 h-full w-full bg-[linear-gradient(to_right,rgb(var(--primary))_1px,transparent_1px),linear-gradient(to_bottom,rgb(var(--primary))_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_40%_55%_at_50%_0%,#000_30%,transparent_110%)]">
+<i data-lucide="badge"></i>
+</div>
+</div>
+<div id="cart-drawer" class="w-screen h-screen flex items-center justify-end z-50 fixed top-0 left-0 group hidden" data-state="closed">
+<div class="bg-background border-l h-full w-full lg:w-[500px] p-5 flex flex-col">
+<div class="flex items-center justify-between mb-4">
+<h4 class="text-xl font-semibold tracking-tight">Carrinho</h4>
+<button onclick="closeCart()">
+<i data-lucide="x" class="text-muted-foreground hover:text-foreground transition-colors"></i>
+</button>
+</div>
+<div class="space-y-3 h-full flex flex-col" id="products-list"></div>
+<div class="mt-auto">
+<div class="bg-secondary w-full flex p-3 rounded-sm flex justify-between font-semibold mb-3" id="cart-pricing">
+<div>Valor Total:</div>
+<span>R$0,00</span>
+</div>
+<a href="checkout" class="inline-flex items-center gap-2 justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow hover:bg-primary/90 h-10 px-5 py-2 w-full">
+<i data-lucide="external-link" class="size-5"></i>
+Ir para a compra
+</a>
+</div>
+</div>
+</div>
+<main id="__mginex">
+<div class="space-y-8 py-6">
+<section>
+<div class="container py-3 flex items-center justify-center">
+<div class="flex flex-col items-start sm:items-center justify-center sm:text-center">
+<div class="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 rounded-full px-4 py-2 mb-3">
+<div class="flex items-center justify-center relative">
+<div class="w-2 h-2 bg-primary rounded-full "></div>
+<div class="w-2 h-2 bg-primary rounded-full animate-ping absolute"></div>
+</div>
+<span class="text-sm font-medium text-primary">Estamos online</span>
+</div>
+<h1 class="text-5xl sm:text-6xl lg:text-7xl lg:max-w-2xl font-bold mb-3">
+A <span class="text-primary">Melhor Loja</span> de Produtos Digitais
+</h1>
+<p class="text-muted-foreground lg:text-lg lg:max-w-lg leading-relaxed">
+A <strong>
+Cristal Store
+</strong> é reconhecida como a líder do mercado, oferecendo uma seleção imbatível de
+produtos digitais com os <span class="text-primary">melhores preços e qualidade excepcionais</span>.
+</p>
+<div class="flex flex-row gap-3 mt-3">
+<a class="group inline-flex items-center gap-2 justify-center whitespace-nowrap rounded-md font-semibold transition-[background-color,color,transform,border-color] duration-150 ease-out-quad focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/80 h-12 px-6 active:scale-[0.975]" type="button" href="">
+Ver produtos
+<i data-lucide="arrow-right" class="size-5 group-hover:translate-x-1 transition-transform"></i>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">Categorias
+Populares</span>
+</h4>
+<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-7 gap-3">
+ <div style="opacity: 1; transform: none">
+<a class="bg-white/[1%] rounded-md border backdrop-blur-sm shadow aspect-[180/250] flex items-end justify-center py-8 px-2 relative before:content-[''] overflow-hidden cursor-pointer border-2 hover:border-primary hover:scale-[97%] transition-all" href="sorte">
+
+<img src="b639f7ea-8743-4beb-b4ae-59ecc82e2901.png" class="absolute top-0 left-0 w-full h-full select-none object-cover" style="mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, transparent 100%)">
+
+<span class="text-sm sm:text-lg font-semibold z-10 text-center uppercase">🎁 Sorte</span>
+</a>
+</div>
+ <div style="opacity: 1; transform: none">
+<a class="bg-white/[1%] rounded-md border backdrop-blur-sm shadow aspect-[180/250] flex items-end justify-center py-8 px-2 relative before:content-[''] overflow-hidden cursor-pointer border-2 hover:border-primary hover:scale-[97%] transition-all" href="servicos">
+
+<img src="ee6e54ef-fffe-4a9f-9c9e-c4c3a864b9e1.png" class="absolute top-0 left-0 w-full h-full select-none object-cover" style="mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, transparent 100%)">
+
+<span class="text-sm sm:text-lg font-semibold z-10 text-center uppercase">💻 Discord</span>
+</a>
+</div>
+ <div style="opacity: 1; transform: none">
+<a class="bg-white/[1%] rounded-md border backdrop-blur-sm shadow aspect-[180/250] flex items-end justify-center py-8 px-2 relative before:content-[''] overflow-hidden cursor-pointer border-2 hover:border-primary hover:scale-[97%] transition-all" href="roblox">
+
+<img src="63190b3a-5716-420f-97f9-5e19cd6d847c.png" class="absolute top-0 left-0 w-full h-full select-none object-cover" style="mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, transparent 100%)">
+
+<span class="text-sm sm:text-lg font-semibold z-10 text-center uppercase">🎮 Roblox</span>
+</a>
+</div>
+ <div style="opacity: 1; transform: none">
+<a class="bg-white/[1%] rounded-md border backdrop-blur-sm shadow aspect-[180/250] flex items-end justify-center py-8 px-2 relative before:content-[''] overflow-hidden cursor-pointer border-2 hover:border-primary hover:scale-[97%] transition-all" href="outros">
+
+<img src="cdf1d33e-937f-4172-97b6-b8c6117851ba.png" class="absolute top-0 left-0 w-full h-full select-none object-cover" style="mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, transparent 100%)">
+
+<span class="text-sm sm:text-lg font-semibold z-10 text-center uppercase">➕ Outros</span>
+</a>
+</div>
+ <div style="opacity: 1; transform: none">
+<a class="bg-white/[1%] rounded-md border backdrop-blur-sm shadow aspect-[180/250] flex items-end justify-center py-8 px-2 relative before:content-[''] overflow-hidden cursor-pointer border-2 hover:border-primary hover:scale-[97%] transition-all" href="free-fire">
+
+<img src="cba29f4a-df6d-40d4-8948-457f5fc3237c.png" class="absolute top-0 left-0 w-full h-full select-none object-cover" style="mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, transparent 100%)">
+
+<span class="text-sm sm:text-lg font-semibold z-10 text-center uppercase">🎯 Free Fire</span>
+</a>
+</div>
+ <div style="opacity: 1; transform: none">
+<a class="bg-white/[1%] rounded-md border backdrop-blur-sm shadow aspect-[180/250] flex items-end justify-center py-8 px-2 relative before:content-[''] overflow-hidden cursor-pointer border-2 hover:border-primary hover:scale-[97%] transition-all" href="metodos">
+
+<img src="5326bebe-5aa7-45b0-9d53-7e5b1213d54e.png" class="absolute top-0 left-0 w-full h-full select-none object-cover" style="mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, transparent 100%)">
+
+<span class="text-sm sm:text-lg font-semibold z-10 text-center uppercase">⚙️ Métodos</span>
+</a>
+</div>
+ <div style="opacity: 1; transform: none">
+<a class="bg-white/[1%] rounded-md border backdrop-blur-sm shadow aspect-[180/250] flex items-end justify-center py-8 px-2 relative before:content-[''] overflow-hidden cursor-pointer border-2 hover:border-primary hover:scale-[97%] transition-all" href="packs">
+
+<img src="f2d7a408-4ba6-4831-bb34-e6b257f3524a.png" class="absolute top-0 left-0 w-full h-full select-none object-cover" style="mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, transparent 100%)">
+
+<span class="text-sm sm:text-lg font-semibold z-10 text-center uppercase">📦 Packs</span>
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="01976560-5f2d-70cf-8c6d-d8920196d296">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+🎁 Sorte
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="019766b3-4fcc-7fa4-be16-93833ce91c13">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+💻 Discord
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="01976e0f-1b5a-75f3-9eb8-c72a82435279">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+🎮 Roblox
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="019793ab-b4e4-7db7-b63b-267eba8f49a2">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+➕ Outros
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="01979ad9-7c57-7246-9cfc-739aed9cc77c">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+🎯 Free Fire
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="01979ecf-b958-7a28-a024-43b08cf9cdf3">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+⚙️ Métodos
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="0197a943-f654-782c-bbf6-3a4da432d8ba">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+📦 Packs
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="0197a9dd-3ea5-71e7-bc10-1aa3e21e9eef">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+🤖 Bots
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="0197d30d-fa6d-7194-abe1-2fcf41c17e97">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+💻 TikTok
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+<div id="products">
+<section id="category-section" class="min-h-[300px]" data-category-id="0197ef78-371e-73cc-b5c8-aef354b37137">
+<div class="container">
+<h4 class="mb-8">
+<span class="bg-primary/20 border-2 border-primary px-4 py-3 rounded-md text-sm md:text-[1.1rem] font-semibold">
+📚 Cursos
+</span>
+</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-4" id="products-list"></div>
+</div>
+</section>
+</div>
+
+</div></main>
+<footer class="border-t bg-background/80 py-10 mt-20">
+<div class="container space-y-6 flex flex-col">
+<div class="grid gap-8 md:grid-cols-[2fr_3fr]">
+<div class="space-y-4 pr-10">
+<div class="space-y-3">
+<img src="d293fdcd-b888-4b68-9154-d4fa319be496.png" class="w-12 h-12 rounded-sm object-cover" alt="Cristal Store">
+<div>
+<p class="text-sm text-muted-foreground mb-2"></p>
+
+
+</div>
+</div>
+<div class="flex items-center gap-4">
+
+<a class="flex items-center justify-center" target="_blank" href="g2GwjCMJJu">
+<i class="fa-brands fa-discord text-2xl text-muted-foreground hover:text-foreground transition-colors"></i>
+</a>
+
+</div>
+<div class="font-medium text-xs text-muted-foreground">Copyright © Cristal Store - All Rights Reserved</div>
+</div>
+<nav class="grid grid-cols-2 sm:grid-cols-3 gap-4 w-full">
+<div>
+<h2 class="font-medium text-foreground">Navegação</h2>
+<ul class="fspace-y-1 mt-3">
+<li>
+<a class="text-sm text-muted-foreground hover:text-foreground hover:underline" href="feedbacks">Avaliações</a>
+</li>
+<li>
+<a class="text-sm text-muted-foreground hover:text-foreground hover:underline" href="">Catálogo</a>
+</li>
+<li>
+<a class="text-sm text-muted-foreground hover:text-foreground hover:underline" href="checkout">Carrinho</a>
+</li>
+</ul>
+</div>
+<div>
+<h2 class="font-medium text-foreground">Empresa</h2>
+<ul class="fspace-y-1 mt-3">
+<li>
+<a class="text-sm text-muted-foreground hover:text-foreground hover:underline" href="terms">Termos e Serviços</a>
+</li>
+<li>
+<a class="text-sm text-muted-foreground hover:text-foreground hover:underline" href="terms">Termos de uso</a>
+</li>
+</ul>
+</div>
+<div>
+<h2 class="font-medium text-foreground">Conta</h2>
+<ul class="fspace-y-1 mt-3">
+<li>
+<a class="text-sm text-muted-foreground hover:text-foreground hover:underline" href="">Minha conta</a>
+</li>
+<li>
+<a class="text-sm text-muted-foreground hover:text-foreground hover:underline" href="">Minhas compras</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+<div data-orientation="horizontal" role="none" class="shrink-0 bg-border h-[1px] w-full"></div>
+<div class="text-[0.9rem] text-center mx-auto">
+Desenvolvido com <a class="text-primary hover:underline" href="">Mginex</a>
+</div>
+</div>
+</footer>
+<script src="lucide.min.js"></script>
+<script type="text/javascript" src="toastify-js"></script>
+<link rel="stylesheet" type="text/css" href="toastify.min.css">
+<script>
+lucide.createIcons();
+</script>
+<script src="socket.io.min.js" integrity="sha384-mkQ3/7FUtcGyoppY6bz/PORYoGqOl7/aSUMn2ymDOJcapfS6PHqxhRTMh1RR0Q6+" crossorigin="anonymous"></script>
+<script src="mginex.js"></script>
+<script src="main.js"></script>
+<script src="cart.js"></script>
+<script src="dialog.js"></script>
+<!-- LOADING INTEGRATIONS -->
+<!-- UTMIFY -->
+
+<!-- GOOGLE_ANALYTICS -->
+
+<!-- LOADING INTEGRATIONS -->
+
+
+</body></html>
